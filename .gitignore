@@ -1,0 +1,19 @@
+# Environment files
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.class
+
+# Docker
+.dockerignore
+
+# IDE
+.vscode/
+.idea/
