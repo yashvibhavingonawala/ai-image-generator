@@ -172,7 +172,7 @@ async def generate_image_get(prompt: str = ""):
             return {"success": True, "image_url": image_url}
         else:
             raise Exception("No image data received")
-            
+
     except Exception as e:
         logger.error(f"Image generation failed: {str(e)}")
         return {"success": False, "error": str(e)}
@@ -219,7 +219,7 @@ async def generate_image_enhanced(request: ImageRequest):
             }
         else:
             raise Exception("No image data received")
-            
+
     except Exception as e:
         logger.error(f"Enhanced image generation failed: {str(e)}")
         return {"success": False, "error": str(e)}
@@ -578,5 +578,5 @@ if __name__ == "__main__":
         port=port,
         log_level="info",
         access_log=True,
-        reload=not PRODUCTION_MODE
+        reload=False
     )
